@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration</title>
+</head>
+<body>
+    <!-- Purpose: Registration form for a college event -->
+
+    <h1>TechFest 2027 - Event Registration</h1>
+    <p>TechFest is our annual college event with coding, quiz and design competitions.
+       Fill in the form below to take part.</p>
+    <hr>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Participant Details</legend>
+
+            <p>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" minlength="3" placeholder="Enter your name" required>
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </p>
+            <p>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10"
+                       title="Enter a 10-digit phone number" placeholder="10-digit number" required>
+            </p>
+            <p>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" max="2026-12-31" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Category</legend>
+            <input type="radio" id="coding" name="category" value="coding" required>
+            <label for="coding">Coding Contest</label><br>
+            <input type="radio" id="quiz" name="category" value="quiz">
+            <label for="quiz">Technical Quiz</label><br>
+            <input type="radio" id="design" name="category" value="design">
+            <label for="design">Web Design</label>
+        </fieldset>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I accept the event terms and conditions.</label>
+        </p>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
