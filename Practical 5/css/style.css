@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f4f8; color: #222; }
+header, footer { background: #243b6b; color: white; text-align: center; padding: 15px; }
+nav a { color: white; margin: 0 10px; }
+nav a:hover { color: #ffc947; }
+img { display: block; width: 100%; height: auto; }
+main { max-width: 700px; margin: auto; padding: 15px; }
+section { background: white; border: 1px solid #ccd; border-radius: 8px; padding: 15px; margin-bottom: 15px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+@media (max-width: 600px) {
+    nav a { display: block; margin: 8px 0; }
+}
